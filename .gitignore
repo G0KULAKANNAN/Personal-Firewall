@@ -1,0 +1,5 @@
+PersonalFirewall/FirewallManager.ps1
+PersonalFirewall/FirewallRules.ps1
+__pycache__/
+logs/
+*.pyc
